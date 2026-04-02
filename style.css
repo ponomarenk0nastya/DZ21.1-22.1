@@ -1,0 +1,61 @@
+body {
+    background-color: #5D5D5D;
+}
+
+nav {
+	display: flex;
+    justify-content: center;
+    gap: 50px;
+    background: #fff;
+	font-family: arial;
+	font-weight: bold;
+	padding: 15px 30px;
+	border-radius: 20px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7);
+	margin-bottom: 30px;
+	text-align: center;
+}
+
+nav a:link {
+	text-decoration: none;
+	color: #000000;
+	transition:0.3s;
+}
+
+nav a:hover {
+	color: #2c3e50;
+	font-weight: 800;
+}
+
+.list{
+	background: white;
+	padding: 20px;
+	border-radius: 15px;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+	width: 100%;
+	max-width: 400px;
+}
+
+#title{
+	font-family: arial;
+	font-weight: bold;
+}
+
+.information{
+	color: white;
+}
+
+.contact{
+	background: white;
+	padding: 20px;
+	border-radius: 15px;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+	width: 100%;
+	max-width: 250px;
+}
+
+.photos{
+	color: white;
+	font-family: arial;
+	font-weight: bold;
+}
